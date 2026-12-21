@@ -29,7 +29,6 @@
 | **PNTHR Audit** | Frozen-commit manual security reviews & verdict-first reports | Open | [pnthr.xyz/audit](https://www.pnthr.xyz/audit) |
 | **Alcyone AI** | Rust agent harness with native WebView2 cockpit & Computer Use | Active | [alcyone-ai.pages.dev](https://alcyone-ai.pages.dev/) |
 | **NU LIGHT** | 4v4 arena FPS in Three.js (+ UE 5.9 Arena line) | Playable | [nulight-7xg.pages.dev](https://nulight-7xg.pages.dev/) |
-| **NU LIGHT World** | Universe & lore portal | Live | [nulight-world.pages.dev](https://nulight-world.pages.dev/) |
 | **Pirates Glory** | Open-world pirate survival · OpenGame Game Jam #1 entry | Live | [opengame.io/g/n73temjckj](https://opengame.io/g/n73temjckj) |
 | **Sage Arcade** | 47-game browser cabinet | Live | [sage-arcade.pages.dev](https://sage-arcade.pages.dev/) |
 | **Alcyone Noel** | *The Quiet Season* interactive experience | Live | [alcyone-noel.pages.dev](https://alcyone-noel.pages.dev/) |
